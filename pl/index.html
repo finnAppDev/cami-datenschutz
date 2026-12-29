@@ -65,6 +65,17 @@ ul { margin: 0 0 14px; padding-left: 1.2em; max-width: 66ch; }
 li { margin-bottom: 8px; }
 code { font-size: .9em; background: var(--karte); padding: 1px 5px; border-radius: 5px;
   word-break: break-word; }
+.schluss { --e: min(calc(100vw / 1080), .62px); position: relative; overflow: hidden;
+  height: calc(850 * var(--e)); cursor: pointer; }
+.buehne { position: absolute; left: 50%; top: calc(-380 * var(--e)); width: calc(1080 * var(--e));
+  height: calc(1920 * var(--e)); margin-left: calc(-540 * var(--e)); }
+.buehne svg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; overflow: visible; }
+.zeile { position: absolute; left: 0; width: 100%; text-align: center; white-space: pre; overflow: hidden; }
+.zeile span { display: inline-block; }
+#name { top: calc(905 * var(--e)); height: calc(200 * var(--e)); line-height: calc(210 * var(--e));
+  font-weight: 700; font-size: calc(150 * var(--e)); color: var(--schrift); }
+.slogan { top: calc(1100 * var(--e)); height: calc(80 * var(--e)); line-height: calc(80 * var(--e));
+  font-size: calc(54 * var(--e)); color: var(--weg); }
 </style>
 </head>
 <body>
@@ -175,9 +186,148 @@ code { font-size: .9em; background: var(--karte); padding: 1px 5px; border-radiu
 <p>Jeśli coś zmieni się w sposobie postępowania z danymi, ta strona zostanie zaktualizowana, a data na górze zmieniona.</p>
 <h2>Administrator</h2>
 <address>Finn Cardona Santafé<br>
-E-mail: appentwicklung@mein.gmx<br>
-Adres pocztowy: zob. <a href="https://finnappdev.github.io/impressum/pl/">Nota prawna</a></address>
+E-mail: appentwicklung@mein.gmx</address>
 </div>
+<section class="schluss" role="img" aria-label="Camí. Język jako podróż">
+<div class="buehne" aria-hidden="true">
+<svg id="welt" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <clipPath id="fenster"><rect id="rahmen" x="-1000" y="0" width="3080" height="1920" rx="0"/></clipPath>
+    <clipPath id="himmelclip"><rect x="-60" y="-160" width="220" height="216"/></clipPath>
+    <clipPath id="wegclip"><rect id="wegfenster" x="-60" y="59" width="220" height="0"/></clipPath>
+    <radialGradient id="glut" gradientUnits="userSpaceOnUse" cx="50" cy="56" r="82">
+      <stop offset="0" stop-color="#F3B95A"/>
+      <stop offset=".3" stop-color="#E58A4A"/>
+      <stop offset=".55" stop-color="#B8604F" stop-opacity=".85"/>
+      <stop offset=".8" stop-color="#6A5563" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#1F4E5F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#fenster)">
+    <g id="kamera" transform="translate(-160 312) scale(14)">
+      <g clip-path="url(#himmelclip)">
+        <rect x="-60" y="-160" width="220" height="216" fill="#1F4E5F"/>
+        <rect id="nacht" x="-60" y="-160" width="220" height="216" fill="#12343F"/>
+        <rect id="glutfeld" x="-60" y="-160" width="220" height="216" fill="url(#glut)"/>
+        <path id="berg1" fill="#2D6678" d="M-60 60V40L-8 28 4 35 17 24 32 38 46 33 60 41 74 27 86 34 98 22 112 32 160 38V60Z"/>
+        <g id="strahlen"></g>
+        <circle id="sonne" cx="50" cy="56.0" r="26.0" fill="#E9A63C"/>
+        <path id="berg2" fill="#193F4D" d="M-60 60V52L0 44 14 48 28 45 42 53 56 54 70 49 84 43 100 48 160 51V60Z"/>
+      </g>
+      <rect x="-60" y="56" width="220" height="160" fill="#F6E9DA"/>
+      <g id="boden">
+        <rect x="-60" y="56" width="220" height="160" fill="#DDB08A"/>
+        <path fill="#D29C74" d="M-60 74C-20 66 20 78 60 72S130 66 160 74V216H-60Z"/>
+        <path fill="#C48A62" d="M-60 98C-10 86 30 104 80 94S140 92 160 98V216H-60Z"/>
+      </g>
+      <polygon id="weg" points="43.127,59.2 56.873,59.2 89.818,180 10.182,180" clip-path="url(#wegclip)" fill="#C4552D"/>
+    </g>
+  </g>
+</svg>
+<div class="zeile" id="name"><span>C</span><span>a</span><span>m</span><span>í</span></div>
+<div class="zeile slogan"><span>Język</span> <span>jako</span> <span>podróż</span></div>
+</div>
+</section>
+<noscript><style>.schluss { display: none; }</style></noscript>
+<script>
+(() => {
+const gsap = { timeline() {
+  const zuege = [], num = /-?\d*\.?\d+(?:e-?\d+)?/g, form = {
+    none: t => t, sine: t => 1 - Math.cos(t * Math.PI / 2), power2: t => t ** 3,
+    power3: t => t ** 4, back: (t, s) => t * t * ((s + 1) * t - s) };
+  function kurve(name) {
+    const [, art, seite, s] = /^(\w+)(?:\.(\w+))?(?:\((.+)\))?$/.exec(name), f = t => form[art](t, +s);
+    return seite === 'out' ? t => 1 - f(1 - t)
+      : seite === 'inOut' ? t => t < .5 ? f(2 * t) / 2 : 1 - f(2 - 2 * t) / 2 : f;
+  }
+  const werte = v => Object.entries({ ...v.attr }).map(([k, w]) => ['@' + k, String(w)])
+    .concat(['opacity', 'y'].filter(k => k in v).map(k => [k, String(v[k])]));
+  function stand(el, k, ziel) {
+    const davor = zuege.filter(z => z.el === el && z.k === k).pop();
+    if (davor) return davor.b;
+    return k === 'y' ? '0' : k === 'opacity' ? '1' : el.getAttribute(k.slice(1)) || ziel.replace(num, '0');
+  }
+  function dazu(was, von, nach, v, ab) {
+    const alle = typeof was === 'string' ? document.querySelectorAll(was) : [was];
+    alle.forEach((el, i) => werte(nach || von).forEach(([k, w]) => {
+      const a = von ? Object.fromEntries(werte(von))[k] : stand(el, k, w);
+      zuege.push({ el, k, a, b: nach ? w : stand(el, k, w), ab: ab + i * (v.stagger || 0),
+        dauer: v.duration, kurve: kurve(v.ease) });
+    }));
+  }
+  return {
+    to: (w, v, ab) => dazu(w, null, v, v, ab), from: (w, v, ab) => dazu(w, v, null, v, ab),
+    fromTo: (w, a, v, ab) => dazu(w, a, v, v, ab),
+    ende: () => Math.max(...zuege.map(z => z.ab + z.dauer)),
+    zeige(t) {
+      const gilt = new Map();
+      for (const z of zuege) {
+        if (!gilt.has(z.el)) gilt.set(z.el, {});
+        const e = gilt.get(z.el);
+        if (!e[z.k] || z.ab <= t) e[z.k] = z;
+      }
+      gilt.forEach((e, el) => { for (const k in e) {
+        const z = e[k], p = z.kurve(Math.min(1, Math.max(0, (t - z.ab) / z.dauer))), von = z.a.match(num);
+        let i = 0;
+        const w = z.b.replace(num, b => +(+von[i] + (b - von[i++]) * p).toFixed(3));
+        if (k === 'opacity') el.style.opacity = w;
+        else if (k === 'y') el.style.transform = `translateY(calc(${w} * var(--e)))`;
+        else el.setAttribute(k.slice(1), w);
+      } });
+    } };
+} };
+// Geometrie des Icons aus tool/build_icon.py (100er-Raster).
+const H=56.0,R=26.0;
+const g=document.getElementById('strahlen'),innen=R+3;
+const keil=(k,l)=>[[innen,-.09],[innen+9*l,-.05],[innen+9*l,.05],[innen,.09]]
+  .map(([r,d])=>{const w=k*Math.PI/5+d;return (50+r*Math.cos(w)).toFixed(3)+','+(H+r*Math.sin(w)).toFixed(3)}).join(' ');
+const tl=gsap.timeline({paused:true});
+// Sonnenaufgang im ganzen Bild
+tl.fromTo('#sonne',{attr:{cy:86}},{attr:{cy:H},duration:1.0,ease:'power3.out'},.1);
+tl.to('#nacht',{opacity:0,duration:.9,ease:'sine.out'},.15);
+tl.fromTo('#wegfenster',{attr:{height:0}},{attr:{height:125},duration:.7,ease:'power2.in'},.1);
+for(let k=0;k<10;k++){
+  const p=document.createElementNS('http://www.w3.org/2000/svg','polygon');
+  p.setAttribute('fill','#E9A63C');p.setAttribute('points',keil(k,0));g.appendChild(p);
+  tl.fromTo(p,{attr:{points:keil(k,0)},opacity:0},{attr:{points:keil(k,1)},opacity:1,duration:.45,ease:'back.out(1.8)'},.65);
+  tl.to(p,{attr:{points:keil(k,0)},opacity:0,duration:.5,ease:'power2.in'},2.4);
+}
+tl.fromTo(g,{attr:{transform:'rotate(0 50 56.0)'}},{attr:{transform:'rotate(80 50 56.0)'},duration:3.6,ease:'none'},0);
+// Die Kamera fährt zurück, die Landschaft wird zum Icon
+const fahrt={duration:.9,ease:'power3.inOut'};
+tl.to('#kamera',{attr:{transform:'translate(310 430) scale(4.6)'},...fahrt},.8);
+tl.to('#rahmen',{attr:{x:310,y:430,width:460,height:460,rx:100},...fahrt},.8);
+tl.to('#berg1',{attr:{transform:'translate(0 36)'},duration:.6,ease:'power2.in'},.85);
+tl.to('#berg2',{attr:{transform:'translate(0 18)'},duration:.5,ease:'power2.in'},.8);
+tl.to('#glutfeld',{opacity:0,duration:.7,ease:'sine.inOut'},.85);
+tl.to('#boden',{opacity:0,duration:.6,ease:'sine.inOut'},.75);
+// Schrift steigt aus der Zeile auf
+tl.from('#name span',{y:210,duration:.55,ease:'back.out(1.3)',stagger:.06},1.3);
+tl.from('.slogan span',{y:85,duration:.45,ease:'power3.out',stagger:.14},1.55);
+tl.from('.klein span',{y:30,opacity:0,duration:.45,ease:'power2.out',stagger:.2},2.1);
+window.__timelines=window.__timelines||{};window.__timelines.root=tl;
+const buehne = document.querySelector('.schluss');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) tl.zeige(tl.ende());
+else {
+  let lauf = 0;
+  const los = () => {
+    cancelAnimationFrame(lauf);
+    let start;
+    const bild = jetzt => {
+      start ??= jetzt;
+      const t = (jetzt - start) / 1000;
+      tl.zeige(t);
+      if (t < tl.ende()) lauf = requestAnimationFrame(bild);
+    };
+    lauf = requestAnimationFrame(bild);
+  };
+  tl.zeige(0);
+  new IntersectionObserver((e, b) => { if (e.some(x => x.isIntersecting)) { b.disconnect(); los(); } },
+    { threshold: .6 }).observe(buehne);
+  buehne.addEventListener('click', los);
+}
+})();
+</script>
 </main>
 <footer><div class="breit">
 <p><a href="https://finnappdev.github.io/impressum/pl/">Nota prawna</a></p>
