@@ -322,8 +322,10 @@ else {
     lauf = requestAnimationFrame(bild);
   };
   tl.zeige(0);
-  new IntersectionObserver((e, b) => { if (e.some(x => x.isIntersecting)) { b.disconnect(); los(); } },
-    { threshold: .6 }).observe(buehne);
+  const genug = x => x.intersectionRect.height
+    >= .8 * Math.min(x.boundingClientRect.height, (x.rootBounds || x.boundingClientRect).height) - 1;
+  new IntersectionObserver((e, b) => { if (genug(e[e.length - 1])) { b.disconnect(); los(); } },
+    { threshold: Array.from({ length: 101 }, (_, i) => i / 100) }).observe(buehne);
   buehne.addEventListener('click', los);
 }
 })();
