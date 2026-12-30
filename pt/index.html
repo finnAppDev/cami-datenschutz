@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade – Camí</title>
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../icon.png">
+<link rel="alternate" hreflang="de" href="https://finnappdev.github.io/cami-datenschutz/">
+<link rel="alternate" hreflang="ca" href="https://finnappdev.github.io/cami-datenschutz/ca/">
+<link rel="alternate" hreflang="en" href="https://finnappdev.github.io/cami-datenschutz/en/">
+<link rel="alternate" hreflang="fr" href="https://finnappdev.github.io/cami-datenschutz/fr/">
+<link rel="alternate" hreflang="es" href="https://finnappdev.github.io/cami-datenschutz/es/">
+<link rel="alternate" hreflang="pl" href="https://finnappdev.github.io/cami-datenschutz/pl/">
+<link rel="alternate" hreflang="pt" href="https://finnappdev.github.io/cami-datenschutz/pt/">
+<link rel="alternate" hreflang="uk" href="https://finnappdev.github.io/cami-datenschutz/uk/">
+<!-- ERZEUGT durch tool/datenschutz_seite.py aus docs/datenschutz*.md. Zuerst aendert sich
+     lib/ui/app_text*.dart (die Quelle), dann die Markdown-Datei.
+     Nicht von Hand aendern. -->
+<style>
+@font-face { font-family: Roboto; font-weight: 400; font-display: swap; src: url(../schrift/roboto-regular.woff2); }
+@font-face { font-family: Roboto; font-weight: 500; font-display: swap; src: url(../schrift/roboto-medium.woff2); }
+@font-face { font-family: Roboto; font-weight: 700; font-display: swap; src: url(../schrift/roboto-bold.woff2); }
+@font-face { font-family: Roboto; font-weight: 400; font-display: swap; src: url(../schrift/roboto-regular-kyrillisch.woff2); unicode-range: U+0400-052F; }
+@font-face { font-family: Roboto; font-weight: 500; font-display: swap; src: url(../schrift/roboto-medium-kyrillisch.woff2); unicode-range: U+0400-052F; }
+@font-face { font-family: Roboto; font-weight: 700; font-display: swap; src: url(../schrift/roboto-bold-kyrillisch.woff2); unicode-range: U+0400-052F; }
+:root { color-scheme: light dark; --terrakotta: #c4552d; --meerblau: #1f5a73; --meerblauHell: #d5e6ee; --papier: #f4ede1; --karte: #fffdf8; --tinte: #2a2320; --tinteLeise: #6e625a; --aufTerrakotta: #ffffff; --fokus: #1f5a73; --schrift: #1f5a73; --meer: #cee0e7; --land: #eee4d2; --landrand: #c4b49c; --weg: #c4552d; --ort: #8c3a1e; --rundung: 22px; }
+@media (prefers-color-scheme: dark) { :root { --papier: #1a110f; --karte: #271d1b; --tinte: #f1dfda; --tinteLeise: #d8c2bb; --terrakotta: #ffb59d; --aufTerrakotta: #55200c; --meerblau: #16455a; --meerblauHell: #16455a; --fokus: #8cc3da; --schrift: #f1dfda; --meer: #1e2b33; --land: #3a362f; --landrand: #57503f; --weg: #d9703f; --ort: #e08a5a; } }
+*, ::before { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--papier); color: var(--tinte); overflow-x: clip;
+  font: 17px/1.55 Roboto, system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+img, svg { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+address { font-style: normal; }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 3px; }
+h1 { font-size: clamp(31px, 4vw, 44px); line-height: 1.12; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-size: 26px; line-height: 1.2; margin: 0 0 18px; }
+p { margin: 0 0 14px; max-width: 66ch; }
+p:last-child { margin-bottom: 0; }
+.breit { max-width: 1120px; margin: 0 auto; padding-inline: 20px; }
+header { background: var(--karte); }
+header .breit { display: flex; align-items: center; justify-content: space-between; padding-block: 12px; }
+.marke { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 22px;
+  color: var(--terrakotta); text-decoration: none; }
+.marke img { width: 36px; border-radius: 9px; }
+.sprachen { position: relative; font-size: 15px; }
+.sprachen summary { cursor: pointer; list-style: none; padding: 10px 18px; border-radius: 99px;
+  background: var(--meerblauHell); font-weight: 500; }
+.sprachen summary::-webkit-details-marker { display: none; }
+.sprachen nav { position: absolute; right: 0; top: 50px; z-index: 2; padding: 8px;
+  background: var(--karte); border-radius: 16px; box-shadow: 0 6px 24px #0003; }
+.sprachen nav a { display: block; padding: 10px 20px; text-decoration: none; }
+footer { background: var(--meerblau); color: #fffdf8; font-size: 14.5px; padding-block: 30px; }
+footer p:first-child a + a { margin-left: 24px; }
+/* Seiten, die nur Text sind: Datenschutz und Impressum. */
+.text { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+.text h1 { font-size: clamp(29px, 3.6vw, 38px); margin-bottom: 8px; }
+.text h2 { font-size: 23px; margin: 44px 0 10px; }
+.text h3 { font-size: 18px; margin: 26px 0 6px; }
+.text a { color: var(--terrakotta); }
+.stand, .hinweis { color: var(--tinteLeise); font-size: 15px; }
+.banner { width: 100%; border-radius: var(--rundung); margin-bottom: 30px; }
+.kurz { background: var(--karte); border-radius: var(--rundung); padding: 22px 24px; margin: 28px 0 8px; }
+.kurz h2 { margin: 0 0 8px; }
+ul { margin: 0 0 14px; padding-left: 1.2em; max-width: 66ch; }
+li { margin-bottom: 8px; }
+code { font-size: .9em; background: var(--karte); padding: 1px 5px; border-radius: 5px;
+  word-break: break-word; }
+.schluss { --e: min(calc(100vw / 1080), .62px); position: relative; overflow: hidden;
+  height: calc(850 * var(--e)); cursor: pointer; }
+.buehne { position: absolute; left: 50%; top: calc(-380 * var(--e)); width: calc(1080 * var(--e));
+  height: calc(1920 * var(--e)); margin-left: calc(-540 * var(--e)); }
+.buehne svg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; overflow: visible; }
+.zeile { position: absolute; left: 0; width: 100%; text-align: center; white-space: pre; overflow: hidden; }
+.zeile span { display: inline-block; }
+#name { top: calc(905 * var(--e)); height: calc(200 * var(--e)); line-height: calc(210 * var(--e));
+  font-weight: 700; font-size: calc(150 * var(--e)); color: var(--schrift); }
+.slogan { top: calc(1100 * var(--e)); height: calc(80 * var(--e)); line-height: calc(80 * var(--e));
+  font-size: calc(54 * var(--e)); color: var(--weg); }
+</style>
+</head>
+<body>
+<header><div class="breit">
+<a class="marke" href="https://finnappdev.github.io/"><img src="../icon.png" width="512" height="512" alt="">Camí</a>
+<details class="sprachen"><summary>Português (Brasil)</summary><nav><a href="../" hreflang="de" lang="de">Deutsch</a><a href="../ca/" hreflang="ca" lang="ca">Català</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pl/" hreflang="pl" lang="pl">Polski</a><a href="../uk/" hreflang="uk" lang="uk">Українська</a></nav></details>
+</div></header>
+<main>
+<div class="text">
+<img class="banner" src="../banner_pt.png" width="1024" height="500" alt="Camí – Um idioma como uma viagem">
+<h1>Política de privacidade</h1>
+<p class="stand">Camí · Atualização: 30 de dezembro de 2026</p>
+<p class="hinweis">Esta é uma tradução. Em caso de dúvida, vale a versão alemã.</p>
+<div class="kurz">
+<h2>Em resumo</h2>
+<p>O Camí não coleta nada sobre você. Não há conta, nem publicidade, nem estatísticas de uso sobre você: só são contados totais diários do ranking, do “Feedback”, do Som por som e das avaliações, sem nomes. Seu progresso fica no seu aparelho. Para os exercícios de pronúncia, o app pode usar o microfone: a gravação é avaliada no aparelho e só sai dele se você pedir a verificação dela com o <strong>Som por som</strong>. O próprio Camí só acessa a internet para quatro coisas, e todas partem de você: quando você participa do <strong>ranking</strong>, quando nos envia algo pelo <strong>“Feedback”</strong>, quando pede a verificação de uma gravação com o <strong>Som por som</strong> e quando <strong>avalia</strong> uma função. Todo o resto quem baixa é o <strong>app Play Store</strong> do seu celular: se há uma atualização, as <strong>fotos</strong> do curso que você está aprendendo e, para o idioma que você está aprendendo, o <strong>pacote de voz</strong> dos exercícios de pronúncia e a <strong>voz própria do Camí</strong> para a leitura em voz alta, além de quais <strong>níveis</strong> estão à venda e quais você comprou ou assinou. Fora isso, o app não baixa nada.</p>
+</div>
+<h2>No seu aparelho</h2>
+<h3>O que é salvo</h3>
+<p>Seu progresso, suas metas e as configurações ficam na memória do app no seu aparelho. Fazem parte disso, por exemplo: as lições concluídas, o dia em que você concluiu uma etapa, as recompensas reunidas, as caixas dos seus cartões de vocabulário, a meta diária e a semanal, os pontos acumulados, sua sequência, o resultado do teste de nivelamento, o idioma que você escolheu aprender e o das explicações, e as configurações de exibição. Se você participa do ranking, somam-se a isso seu número aleatório com a chave dele (como uma senha) e a última lista recebida (veja “Ranking”). Se você já usou o Som por som, também ficam ali um segundo número aleatório para o limite diário e a informação de que você concordou com o envio (veja “Som por som”).</p>
+<p>Não são coletados nome, endereço de e-mail, identificador do aparelho nem localização. Salvar esses dados no seu aparelho é estritamente necessário para o app; para isso não é preciso consentimento (§ 25, parágrafo 2, n.º 2, da lei alemã TDDDG).</p>
+<h3>Na leitura em voz alta</h3>
+<p>Onde o Camí tem uma voz própria e você não escolhe outra, é ela que lê (veja “A voz própria do Camí”). Ela funciona exclusivamente no seu aparelho; o texto não vai para lugar nenhum.</p>
+<p>Nos outros casos, o Camí passa o texto que você quer ouvir para a conversão de texto em voz do seu aparelho e ali só escolhe vozes marcadas como offline. Qual conversão de texto em voz seu aparelho usa e como ela lida com os textos é decisão do fabricante dela (por exemplo, Google ou Samsung); para isso valem as condições dele.</p>
+<h3>Quando você fala</h3>
+<p>Nos exercícios de pronúncia, o microfone ouve enquanto você fala. O reconhecimento é feito <strong>exclusivamente no aparelho</strong>: a gravação é avaliada na hora, não é salva em lugar nenhum e não é enviada, a não ser que você peça a verificação dela com o Som por som (veja ali). Para que você possa ouvi-la, a última gravação fica na memória RAM até você falar de novo ou sair do exercício. Para ouvir, o Camí usa o <strong>pacote de voz</strong> (Vosk; em alguns idiomas, Omnilingual), que ele baixa automaticamente para isso (veja “Pacote de voz para os exercícios de pronúncia”); depois, o pacote fica no seu aparelho e funciona sem internet.</p>
+<p>Antes de solicitar o microfone, o Camí pergunta a você, e você pode recusar. Você também pode desativar a escuta mais tarde, para cada idioma, ou desativar os exercícios de pronúncia por um tempo ou de vez (Configurações → Pronúncia). O curso continua completo em qualquer caso: sem a escuta, você repete as frases sem que nada seja verificado. Onde o Camí poderia ouvir, cada exercício de fala dá então 2 pontos (XP) a menos; isso só afeta os pontos no app e no ranking, não o curso.</p>
+<h3>Backup</h3>
+<p>O Android pode incluir os dados dos apps instalados no backup do aparelho na sua Conta do Google. Se isso acontece ou não é uma configuração do seu celular, não do app; para o backup vale a política de privacidade do Google.</p>
+<p>Independentemente disso, você também pode exportar seu progresso como arquivo (Configurações → Progresso → Exportar o progresso) e guardá-lo onde quiser. O que acontece com esse arquivo é decisão só sua. Se você participa do ranking, seu número aleatório e a chave dele estão nesse arquivo: quem passa o arquivo adiante passa também seu lugar no ranking.</p>
+<h3>Apagar</h3>
+<p>No app: Configurações → Progresso → Redefinir o progresso, se você quiser, só de um idioma. Quem desinstala o app apaga com ele todos os dados do app no aparelho; um backup do aparelho ou um arquivo exportado não são afetados. Seu registro no ranking é apagado pelo botão com que você desativa o ranking; se você desinstalar o app antes, o registro expira depois de 60 dias.</p>
+<h2>Conexões com a internet</h2>
+<p>O Camí só estabelece uma conexão quando a ação parte de você. Os cursos e os mapas já vêm no app; seu progresso nunca sai do aparelho, e uma gravação, só se você pedir a verificação dela com o Som por som. Estas são hoje todas as conexões:</p>
+<h3>Pacote de voz para os exercícios de pronúncia</h3>
+<p><strong>Quando</strong>: automaticamente, assim que você aprende um idioma em que o Camí ouve e o pacote de voz dele ainda não está no seu aparelho; uma vez por idioma, atualmente cerca de 40 a 50 MB; para o holandês, dois, com cerca de 135 MB no total; para o norueguês, um de cerca de 225 MB. Dinamarquês, coreano, grego, croata, islandês, esloveno, basco e árabe compartilham um de cerca de 270 MB, e o árabe tem, além disso, um próprio de cerca de 95 MB. Se você desativou a escuta nesse idioma, o pacote não é baixado.</p>
+<p><strong>O que é enviado</strong>: o pacote de voz é fornecido pelo <strong>app Play Store</strong> do seu celular, pelo mesmo caminho pelo qual ele instala e atualiza o Camí. O Camí não estabelece nenhuma conexão para isso e não passa à Play Store nada sobre você, seu progresso ou suas gravações. A Play Store envia ao Google seus próprios dados, como dados do aparelho e a versão do app.</p>
+<p><strong>Para onde</strong>: para o Google (Google Play); para isso valem os Termos de Serviço do Google Play e a Política de Privacidade do Google. Nós não recebemos nada disso.</p>
+<p><strong>Base legal</strong>: o pacote de voz faz parte dos exercícios de pronúncia do curso que você escolheu (art. 6(1)(b) do GDPR, o regulamento europeu de proteção de dados).</p>
+<p><strong>Desativar</strong>: se a escuta está desativada em um idioma (Configurações → Pronúncia), o pacote dele não é baixado. Um pacote já baixado fica no seu aparelho até você desinstalar o Camí.</p>
+<h3>A voz própria do Camí</h3>
+<p><strong>Quando</strong>: automaticamente, assim que você aprende um idioma para o qual o Camí tem uma voz própria e enquanto você não tiver escolhido outra voz ali; uma única vez para todos os idiomas juntos, atualmente cerca de 130 MB. O catalão tem duas vozes próprias, com cerca de 115 MB no total; o islandês, quatro, com cerca de 240 MB no total; o basco, duas, com cerca de 215 MB no total; e o norueguês, cinco, com cerca de 80 MB no total. Até ela chegar, quem lê é a conversão de texto em voz do seu celular.</p>
+<p><strong>O que é enviado</strong>: a voz é fornecida pelo <strong>app Play Store</strong> do seu celular, como o pacote de voz. O Camí não estabelece nenhuma conexão para isso e não passa à Play Store nada sobre você; a Play Store envia ao Google seus próprios dados, como dados do aparelho e a versão do app. O que a voz lê depois é gerado somente no seu aparelho.</p>
+<p><strong>Para onde</strong>: para o Google (Google Play); para isso valem os Termos de Serviço do Google Play e a Política de Privacidade do Google. Nós não recebemos nada disso.</p>
+<p><strong>Base legal</strong>: a voz faz parte da leitura em voz alta do curso que você escolheu (art. 6(1)(b) do GDPR).</p>
+<p><strong>Desativar</strong>: se, em Configurações → Pronúncia, você escolher uma voz do seu celular antes de a voz do Camí ser baixada, ela não será baixada para esse idioma. Uma voz já baixada fica no seu aparelho até você desinstalar o Camí.</p>
+<h3>Fotos dos cursos</h3>
+<p><strong>Quando</strong>: quando você aprende um curso cujas fotos ainda não estão no seu aparelho: assim que você o escolhe e, depois da atualização que retirou as fotos do app, uma vez para o curso que você está aprendendo no momento. Os cursos em si já vêm no app; até as fotos chegarem, as etapas aparecem sem imagem.</p>
+<p><strong>O que é enviado</strong>: as fotos são fornecidas pelo <strong>app Play Store</strong> do seu celular, como o pacote de voz. O Camí não estabelece nenhuma conexão para isso e não passa à Play Store nada sobre você; a Play Store envia ao Google seus próprios dados, como dados do aparelho e a versão do app.</p>
+<p><strong>Para onde</strong>: para o Google (Google Play); para isso valem os Termos de Serviço do Google Play e a Política de Privacidade do Google. Nós não recebemos nada disso.</p>
+<p><strong>Base legal</strong>: as fotos fazem parte do curso que você escolheu (art. 6(1)(b) do GDPR).</p>
+<p><strong>Desativar</strong>: não é possível desativar isso separadamente: é o mesmo caminho pelo qual o próprio Camí chega ao seu celular. Se você não aprende um curso, as fotos dele não são baixadas.</p>
+<h3>Ranking (opcional)</h3>
+<p>Sem ele não falta nada a você. Ele fica desativado até você ativar e dar seu consentimento; é possível participar a partir de 16 anos. Então vão para o nosso servidor:</p>
+<ul>
+<li>seu <strong>apelido</strong>,</li>
+<li>um <strong>número aleatório</strong> sorteado pelo seu próprio aparelho, com uma chave pela qual o servidor reconhece você (ele só salva a impressão digital dela),</li>
+<li>seus <strong>pontos por exercício com o dia</strong>,</li>
+<li>com os pontos, o <strong>idioma que você aprende e aquele em que o Camí explica</strong>, e a <strong>versão do app</strong>, só para os totais diários (veja “O que cada solicitação leva junto”),</li>
+<li>e, como em qualquer conexão, seu <strong>endereço IP</strong>.</li>
+</ul>
+<p><strong>Para quê</strong>: para que você apareça em um ranking com outras pessoas. Todas as pessoas que participam veem os apelidos e os pontos; por isso, não use seu nome verdadeiro. Se um apelido for ofensivo, nós o retiramos; seus pontos ficam. Fora isso, ninguém recebe os dados. Só é analisada a soma de todos: quantas pessoas participam e quantos pontos se juntam por dia, tipo de exercício, idioma e versão do app, sem apelidos e sem números aleatórios.</p>
+<p><strong>Para onde</strong>: para o nosso próprio servidor. Alugamos a máquina da IONOS SE (data center na Espanha, ou seja, na UE); a IONOS trata os dados em nosso nome, como operadora de dados, e segue nossas instruções.</p>
+<p><strong>A base legal</strong> é o seu consentimento (art. 6(1)(a) do GDPR). Você o revoga desativando o ranking; o que aconteceu até então continua lícito (art. 7(3) do GDPR).</p>
+<p><strong>Por quanto tempo</strong>: se você desativar o ranking, seu registro é apagado; se você estiver offline nesse momento, assim que estiver online de novo. Se nada chegar de você durante 60 dias, ele é apagado automaticamente. Um registro apagado fica no máximo 14 dias nas cópias de segurança do servidor.</p>
+<h3>Feedback</h3>
+<p>Com “Feedback”, no alto da tela, você nos envia um erro ou um pedido. Nada é enviado antes de você tocar em “Enviar”, e só vai o que a janela indica: seu texto e o motivo; no caso de um exercício, o lugar dele no curso e a solução; o idioma que você aprende e o das explicações, a versão do app e o sistema; e uma captura de tela, a não ser que você a desmarque. Além disso, como em qualquer conexão, vai seu endereço IP; ele fica no log do servidor web, mas não junto da mensagem.</p>
+<p>A mensagem não leva nome nem identificador. Por isso não podemos responder a você nem localizar a mensagem mais tarde; então não escreva nada pessoal nela.</p>
+<p><strong>Para onde</strong>: para o mesmo servidor do ranking (IONOS SE, veja ali).</p>
+<p><strong>A base legal</strong> é o nosso legítimo interesse em corrigir os erros que você nos envia (art. 6(1)(f) do GDPR). <strong>Por quanto tempo</strong>: no nosso servidor, até a lermos, no máximo 90 dias, e mais 14 dias nas cópias de segurança. Depois disso, sem texto e sem imagem, só fica o dia em que ela chegou, o tipo, o idioma que você aprende e o das explicações, a versão do app e o que foi feito dela, para podermos contar quantas mensagens chegam e com que rapidez cuidamos delas.</p>
+<h3>Som por som</h3>
+<p>Nos exercícios de pronúncia em catalão, alemão, inglês, espanhol, francês, italiano, basco, árabe, turco, tcheco e hindi, você pode pedir a verificação da sua última gravação <strong>som por som</strong>: nosso servidor diz então, para cada som, se ele saiu certo.</p>
+<p><strong>Quando</strong>: só quando você toca em “Verificar som por som” abaixo da porcentagem; na primeira vez, só depois de você dar seu consentimento na janela que aparece antes. Sem esse toque, nenhuma gravação sai do seu aparelho.</p>
+<p><strong>O que</strong> é enviado: a <strong>gravação</strong> dessa única frase, a <strong>frase</strong> que deveria ser dita, o <strong>idioma que você aprende e o das explicações</strong>, um <strong>número aleatório</strong> sorteado pelo seu próprio aparelho, o <strong>dia</strong> no seu celular, a <strong>versão do app</strong>, o <strong>tipo de instalação</strong> (da Play Store ou uma versão de teste) e o <strong>nível</strong> do exercício (A1 a B2); além disso, como em qualquer conexão, seu endereço IP.</p>
+<p><strong>Para quê</strong>: a gravação e a frase, só para a verificação (e, como impressão digital, para a contagem descrita abaixo); sua voz não é usada para reconhecer você. O número aleatório e o dia, para o <strong>limite diário</strong>: cada pessoa pode pedir a verificação de três gravações por dia e, com uma avaliação, de mais três (veja “Avaliações”). O número não tem nada a ver com o ranking e não está ligado ao seu nome nem ao seu progresso. O endereço IP entra em um limite por conexão que o servidor mantém só na memória RAM, tornado irreconhecível com um valor aleatório que é sorteado de novo todos os dias.</p>
+<p><strong>O que é contado</strong>: de cada verificação, o servidor conta apenas totais diários: quantas verificações houve por idioma, versão, instalação, nível e modelo de sons, quais sons foram apontados, quantas vezes e como soaram em vez disso, qual foi a semelhança e quanto tempo a verificação levou; nunca a gravação, a frase ou o número. Para contar se uma nova tentativa com a mesma frase fica melhor, ele guarda, junto do seu número aleatório, a última verificação durante dez minutos, só na memória RAM (a frase e a gravação, só como impressão digital), e depois a esquece.</p>
+<p><strong>Para onde</strong>: para o mesmo servidor do ranking (IONOS SE, veja ali).</p>
+<p><strong>A base legal</strong> é o seu consentimento (art. 6(1)(a) do GDPR), que você dá na janela antes da primeira verificação. Você o revoga deixando de tocar em “Verificar som por som”; o que aconteceu até então continua lícito (art. 7(3) do GDPR).</p>
+<p><strong>Por quanto tempo</strong>: a <strong>gravação</strong> é verificada somente na memória RAM e descartada logo em seguida; ela nunca é salva, nem mesmo em um log. Para o limite diário ficam uma <strong>impressão digital</strong> do número aleatório (a partir dela não é possível recuperar o número), o dia, quantas verificações foram usadas e qual foi avaliada, <strong>durante dois dias</strong>, e mais 14 dias nas cópias de segurança. Além disso, o servidor só conta quantas verificações houve por dia, idioma e resultado.</p>
+<h3>Avaliações</h3>
+<p>Abaixo de uma verificação com o Som por som, você pode <strong>avaliá-la</strong>: de 1 a 5 estrelas e, se quiser, com uma frase.</p>
+<p><strong>Quando</strong>: só quando você toca em “Enviar”.</p>
+<p><strong>O que</strong> é enviado: as estrelas, sua frase, que função você está avaliando, o idioma que você aprende e o das explicações, a versão do app e o tipo de instalação. Para que a avaliação dê a você mais uma verificação, vão junto seu número aleatório do Som por som e o identificador da verificação avaliada; com isso, o servidor só confere se ela era sua e <strong>não</strong> salva esses dados junto da avaliação. Além disso, como em qualquer conexão, seu endereço IP.</p>
+<p><strong>Para quê</strong>: para vermos o quanto uma função ajuda e podermos melhorá-la. A avaliação não leva nome nem identificador; não podemos responder a você, então não escreva nada pessoal nela.</p>
+<p><strong>Para onde</strong>: para o mesmo servidor (IONOS SE, veja “Ranking”).</p>
+<p><strong>A base legal</strong> é o nosso legítimo interesse em melhorar o Camí a partir do que você nos envia (art. 6(1)(f) do GDPR). <strong>Por quanto tempo</strong>: no máximo 90 dias, e mais 14 dias nas cópias de segurança. Depois disso, só fica quantas avaliações, com quantas estrelas, chegaram em que dia.</p>
+<h3>O que cada solicitação leva junto</h3>
+<p>O que o Camí envia ao nosso servidor (pontos do ranking, Feedback, uma verificação com o Som por som ou uma avaliação) leva o <strong>idioma que você aprende e o das explicações</strong>, a <strong>versão do app</strong> e o <strong>tipo de instalação</strong> (da Play Store ou uma versão de teste). <strong>Eles só são contados em totais diários</strong>, por exemplo “hoje, 340 pontos aprendendo catalão em alemão”: no ranking, nunca ficam junto do seu registro; no Feedback e nas avaliações, só na mensagem ou na avaliação, que de qualquer forma não levam nome. O servidor também conta quantas solicitações chegam por hora e de que tipo são (por exemplo, “enviar pontos” ou “ver a lista”), sem endereço e sem número.</p>
+<p><strong>Para quê</strong>: para vermos o que se aprende e quanto trabalho o servidor tem. Os totais são anônimos; para o que é enviado junto vale a base legal de cada função (veja ali).</p>
+<h3>O log do servidor web</h3>
+<p>No ranking, no “Feedback”, no Som por som e nas avaliações, o servidor web que fica à frente do nosso serviço registra cada solicitação com seu endereço IP no log dele. Isso serve para o funcionamento seguro, por exemplo para detectar ataques, e é nosso legítimo interesse (art. 6(1)(f) do GDPR). O log é apagado depois de 7 dias. Antes disso, sem guardar nenhum endereço, contamos a partir dele quantas conexões diferentes chegaram por dia, quantas delas já tinham aparecido nos dias anteriores e quantas solicitações cada uma enviou; só ficam essas somas (fins estatísticos, art. 5(1)(b) do GDPR). O serviço em si não salva nenhum endereço IP.</p>
+<h3>Aviso de atualização pela Play Store</h3>
+<p>Para saber se há uma versão nova do Camí, o app pergunta ao <strong>app Play Store</strong> do seu celular (as “atualizações no app” do Google). O próprio Camí não estabelece nenhuma conexão para isso e não passa à Play Store nada sobre você. A Play Store envia ao Google seus próprios dados, como dados do aparelho e a versão do app; para isso valem os Termos de Serviço do Google Play e a Política de Privacidade do Google.</p>
+<h3>Compras pela Play Store</h3>
+<p>O que está à venda no Camí você compra no <strong>Google Play</strong>: o pagamento, a fatura e o reembolso são feitos inteiramente pelo Google; para isso valem os Termos de Serviço do Google Play e a Política de Privacidade do Google. O Camí não vê nem seus dados de pagamento nem sua Conta do Google. Ao iniciar e sempre que é aberto, o app pergunta ao <strong>app Play Store</strong> do seu celular quais níveis estão à venda e quais você comprou ou assinou; o próprio Camí não estabelece nenhuma conexão para isso e não passa à Play Store nada sobre você. O que você comprou, o app mantém só na memória RAM, para abrir esses níveis (art. 6(1)(b) do GDPR, a compra); no aparelho, ele só guarda quais níveis estavam à venda da última vez, para que a viagem continue a mesma também sem internet, e, no caso de uma assinatura, quando a Play Store a confirmou pela última vez; assim ela continua aberta também sem internet por até 14 dias. O que o Google nos mostra no Play Console sobre um pedido nós usamos só para o faturamento e os reembolsos.</p>
+<p>Além disso, não há nenhum repasse a terceiros, nenhuma rede de publicidade e nenhum serviço de análise.</p>
+<h2>Seus direitos</h2>
+<p>O que está no seu aparelho pertence a você, e ali você pode consultar e apagar tudo a qualquer momento (veja “O que é salvo” e “Apagar”). Quanto aos dados no nosso servidor, você tem direito a</p>
+<ul>
+<li><strong>acesso</strong> (art. 15 do GDPR) e <strong>exclusão</strong> (art. 17): no caso do ranking, o próprio app oferece os dois: Configurações → “O que está salvo sobre você” e o botão do ranking,</li>
+<li><strong>correção</strong> (art. 16), <strong>limitação do tratamento</strong> (art. 18) e <strong>portabilidade</strong> (art. 20),</li>
+<li><strong>oposição</strong> a um tratamento baseado no nosso legítimo interesse (art. 21),</li>
+<li><strong>revogação</strong> do seu consentimento com efeito para o futuro (art. 7(3)): no caso do ranking, desativando-o.</li>
+</ul>
+<p>Para isso, escreva para o endereço de e-mail no fim da página. No entanto, não podemos atribuir a você uma mensagem do “Feedback” nem uma avaliação, porque elas não levam identificador, e o limite diário do Som por som se apaga sozinho depois de dois dias (art. 11 do GDPR).</p>
+<p><strong>Além disso, você tem o direito de apresentar uma reclamação a uma autoridade de proteção de dados</strong> (art. 77 do GDPR), por exemplo no seu país ou no lugar onde você mora. A autoridade responsável por nós é o Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (a autoridade de proteção de dados do estado alemão de Schleswig-Holstein), Holstenstraße 98, 24103 Kiel, Alemanha, www.datenschutzzentrum.de.</p>
+<h2>Alterações</h2>
+<p>Se algo mudar no tratamento dos dados, esta página será adaptada e a data no alto será atualizada.</p>
+<h2>Responsável</h2>
+<address>Finn Cardona Santafé<br>
+E-mail: appentwicklung@mein.gmx</address>
+</div>
+<section class="schluss" role="img" aria-label="Camí. Um idioma como uma viagem">
+<div class="buehne" aria-hidden="true">
+<svg id="welt" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <clipPath id="fenster"><rect id="rahmen" x="-1000" y="0" width="3080" height="1920" rx="0"/></clipPath>
+    <clipPath id="himmelclip"><rect x="-60" y="-160" width="220" height="216"/></clipPath>
+    <clipPath id="wegclip"><rect id="wegfenster" x="-60" y="59" width="220" height="0"/></clipPath>
+    <radialGradient id="glut" gradientUnits="userSpaceOnUse" cx="50" cy="56" r="82">
+      <stop offset="0" stop-color="#F3B95A"/>
+      <stop offset=".3" stop-color="#E58A4A"/>
+      <stop offset=".55" stop-color="#B8604F" stop-opacity=".85"/>
+      <stop offset=".8" stop-color="#6A5563" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#1F4E5F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#fenster)">
+    <g id="kamera" transform="translate(-160 312) scale(14)">
+      <g clip-path="url(#himmelclip)">
+        <rect x="-60" y="-160" width="220" height="216" fill="#1F4E5F"/>
+        <rect id="nacht" x="-60" y="-160" width="220" height="216" fill="#12343F"/>
+        <rect id="glutfeld" x="-60" y="-160" width="220" height="216" fill="url(#glut)"/>
+        <path id="berg1" fill="#2D6678" d="M-60 60V40L-8 28 4 35 17 24 32 38 46 33 60 41 74 27 86 34 98 22 112 32 160 38V60Z"/>
+        <g id="strahlen"></g>
+        <circle id="sonne" cx="50" cy="56.0" r="26.0" fill="#E9A63C"/>
+        <path id="berg2" fill="#193F4D" d="M-60 60V52L0 44 14 48 28 45 42 53 56 54 70 49 84 43 100 48 160 51V60Z"/>
+      </g>
+      <rect x="-60" y="56" width="220" height="160" fill="#F6E9DA"/>
+      <g id="boden">
+        <rect x="-60" y="56" width="220" height="160" fill="#DDB08A"/>
+        <path fill="#D29C74" d="M-60 74C-20 66 20 78 60 72S130 66 160 74V216H-60Z"/>
+        <path fill="#C48A62" d="M-60 98C-10 86 30 104 80 94S140 92 160 98V216H-60Z"/>
+      </g>
+      <polygon id="weg" points="43.127,59.2 56.873,59.2 89.818,180 10.182,180" clip-path="url(#wegclip)" fill="#C4552D"/>
+    </g>
+  </g>
+</svg>
+<div class="zeile" id="name"><span>C</span><span>a</span><span>m</span><span>í</span></div>
+<div class="zeile slogan"><span>Um</span> <span>idioma</span> <span>como</span> <span>uma</span> <span>viagem</span></div>
+</div>
+</section>
+<noscript><style>.schluss { display: none; }</style></noscript>
+<script>
+(() => {
+const gsap = { timeline() {
+  const zuege = [], num = /-?\d*\.?\d+(?:e-?\d+)?/g, form = {
+    none: t => t, sine: t => 1 - Math.cos(t * Math.PI / 2), power2: t => t ** 3,
+    power3: t => t ** 4, back: (t, s) => t * t * ((s + 1) * t - s) };
+  function kurve(name) {
+    const [, art, seite, s] = /^(\w+)(?:\.(\w+))?(?:\((.+)\))?$/.exec(name), f = t => form[art](t, +s);
+    return seite === 'out' ? t => 1 - f(1 - t)
+      : seite === 'inOut' ? t => t < .5 ? f(2 * t) / 2 : 1 - f(2 - 2 * t) / 2 : f;
+  }
+  const werte = v => Object.entries({ ...v.attr }).map(([k, w]) => ['@' + k, String(w)])
+    .concat(['opacity', 'y'].filter(k => k in v).map(k => [k, String(v[k])]));
+  function stand(el, k, ziel) {
+    const davor = zuege.filter(z => z.el === el && z.k === k).pop();
+    if (davor) return davor.b;
+    return k === 'y' ? '0' : k === 'opacity' ? '1' : el.getAttribute(k.slice(1)) || ziel.replace(num, '0');
+  }
+  function dazu(was, von, nach, v, ab) {
+    const alle = typeof was === 'string' ? document.querySelectorAll(was) : [was];
+    alle.forEach((el, i) => werte(nach || von).forEach(([k, w]) => {
+      const a = von ? Object.fromEntries(werte(von))[k] : stand(el, k, w);
+      zuege.push({ el, k, a, b: nach ? w : stand(el, k, w), ab: ab + i * (v.stagger || 0),
+        dauer: v.duration, kurve: kurve(v.ease) });
+    }));
+  }
+  return {
+    to: (w, v, ab) => dazu(w, null, v, v, ab), from: (w, v, ab) => dazu(w, v, null, v, ab),
+    fromTo: (w, a, v, ab) => dazu(w, a, v, v, ab),
+    ende: () => Math.max(...zuege.map(z => z.ab + z.dauer)),
+    zeige(t) {
+      const gilt = new Map();
+      for (const z of zuege) {
+        if (!gilt.has(z.el)) gilt.set(z.el, {});
+        const e = gilt.get(z.el);
+        if (!e[z.k] || z.ab <= t) e[z.k] = z;
+      }
+      gilt.forEach((e, el) => { for (const k in e) {
+        const z = e[k], p = z.kurve(Math.min(1, Math.max(0, (t - z.ab) / z.dauer))), von = z.a.match(num);
+        let i = 0;
+        const w = z.b.replace(num, b => +(+von[i] + (b - von[i++]) * p).toFixed(3));
+        if (k === 'opacity') el.style.opacity = w;
+        else if (k === 'y') el.style.transform = `translateY(calc(${w} * var(--e)))`;
+        else el.setAttribute(k.slice(1), w);
+      } });
+    } };
+} };
+// Geometrie des Icons aus tool/build_icon.py (100er-Raster).
+const H=56.0,R=26.0;
+const g=document.getElementById('strahlen'),innen=R+3;
+const keil=(k,l)=>[[innen,-.09],[innen+9*l,-.05],[innen+9*l,.05],[innen,.09]]
+  .map(([r,d])=>{const w=k*Math.PI/5+d;return (50+r*Math.cos(w)).toFixed(3)+','+(H+r*Math.sin(w)).toFixed(3)}).join(' ');
+const tl=gsap.timeline({paused:true});
+// Sonnenaufgang im ganzen Bild
+tl.fromTo('#sonne',{attr:{cy:86}},{attr:{cy:H},duration:1.0,ease:'power3.out'},.1);
+tl.to('#nacht',{opacity:0,duration:.9,ease:'sine.out'},.15);
+tl.fromTo('#wegfenster',{attr:{height:0}},{attr:{height:125},duration:.7,ease:'power2.in'},.1);
+for(let k=0;k<10;k++){
+  const p=document.createElementNS('http://www.w3.org/2000/svg','polygon');
+  p.setAttribute('fill','#E9A63C');p.setAttribute('points',keil(k,0));g.appendChild(p);
+  tl.fromTo(p,{attr:{points:keil(k,0)},opacity:0},{attr:{points:keil(k,1)},opacity:1,duration:.45,ease:'back.out(1.8)'},.65);
+  tl.to(p,{attr:{points:keil(k,0)},opacity:0,duration:.5,ease:'power2.in'},2.4);
+}
+tl.fromTo(g,{attr:{transform:'rotate(0 50 56.0)'}},{attr:{transform:'rotate(80 50 56.0)'},duration:3.6,ease:'none'},0);
+// Die Kamera fährt zurück, die Landschaft wird zum Icon
+const fahrt={duration:.9,ease:'power3.inOut'};
+tl.to('#kamera',{attr:{transform:'translate(310 430) scale(4.6)'},...fahrt},.8);
+tl.to('#rahmen',{attr:{x:310,y:430,width:460,height:460,rx:100},...fahrt},.8);
+tl.to('#berg1',{attr:{transform:'translate(0 36)'},duration:.6,ease:'power2.in'},.85);
+tl.to('#berg2',{attr:{transform:'translate(0 18)'},duration:.5,ease:'power2.in'},.8);
+tl.to('#glutfeld',{opacity:0,duration:.7,ease:'sine.inOut'},.85);
+tl.to('#boden',{opacity:0,duration:.6,ease:'sine.inOut'},.75);
+// Schrift steigt aus der Zeile auf
+tl.from('#name span',{y:210,duration:.55,ease:'back.out(1.3)',stagger:.06},1.3);
+tl.from('.slogan span',{y:85,duration:.45,ease:'power3.out',stagger:.14},1.55);
+tl.from('.klein span',{y:30,opacity:0,duration:.45,ease:'power2.out',stagger:.2},2.1);
+window.__timelines=window.__timelines||{};window.__timelines.root=tl;
+const buehne = document.querySelector('.schluss');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) tl.zeige(tl.ende());
+else {
+  let lauf = 0;
+  const los = () => {
+    cancelAnimationFrame(lauf);
+    let start;
+    const bild = jetzt => {
+      start ??= jetzt;
+      const t = (jetzt - start) / 1000;
+      tl.zeige(t);
+      if (t < tl.ende()) lauf = requestAnimationFrame(bild);
+    };
+    lauf = requestAnimationFrame(bild);
+  };
+  tl.zeige(0);
+  const genug = x => x.intersectionRect.height
+    >= .8 * Math.min(x.boundingClientRect.height, (x.rootBounds || x.boundingClientRect).height) - 1;
+  new IntersectionObserver((e, b) => { if (genug(e[e.length - 1])) { b.disconnect(); los(); } },
+    { threshold: Array.from({ length: 101 }, (_, i) => i / 100) }).observe(buehne);
+  buehne.addEventListener('click', los);
+}
+})();
+</script>
+</main>
+<footer><div class="breit">
+<p><a href="https://finnappdev.github.io/impressum/pt/">Aviso legal</a></p>
+<p>Esta página não carrega nada de servidores de terceiros.</p>
+</div></footer>
+</body>
+</html>
